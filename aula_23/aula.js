@@ -95,5 +95,5 @@ function encontrarMaiorValor(a, b, c) {
     return maior;
 }
 
-let resultado = encontrarMaiorValor(18, 80, 55);
+let resultado = encontrarMaiorValor(18, 80, 90);
 console.log("O maior valor é: " + resultado);   
